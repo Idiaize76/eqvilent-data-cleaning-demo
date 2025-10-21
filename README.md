@@ -52,5 +52,5 @@ The script performs the following:
 ---
 
 ## 💡 How to Run
-1.
+1.python eqvilent_data_clean_test.py
 
